@@ -85,6 +85,10 @@ class Plasma(BaseEffect):
         }
         self._prog = self._make_program(_VERT, _FRAG)
         self._vao, self._vbo = self._fullscreen_quad()
+        # Set by update(); defined here so a render() before the first update
+        # draws silence instead of raising (audit 2026-11-26 P3-31).
+        self._bass = 0.0
+        self._treble = 0.0
 
     def render(self) -> None:
         self._prog["iTime"].value = self.time
