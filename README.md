@@ -4,7 +4,7 @@
 
 
 Category pack of trippy, hypnotic procedural visuals for
-[unicorn-viz](https://github.com/iDoMeteor/unicorn-viz).
+[unicorn-viz](https://github.com/unicorntearsproject/unicorn-viz).
 
 ## Effects
 - **Plasma** — classic sin/cos colour-field
